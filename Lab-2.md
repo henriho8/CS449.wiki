@@ -8,3 +8,8 @@ In either case, the Umpire Buddy should not allow any more balls or strikes to b
 Also add an "About" button showing a new screen or window, containing the name of the program (Umpire Buddy 2.0), and your name.
 
 Screenshots (First 4 are pretty much the same from Lab 1):
+
+![1](https://user-images.githubusercontent.com/46879948/73613312-d69b7500-45b9-11ea-9d2e-d4001683302a.png)
+![2](https://user-images.githubusercontent.com/46879948/73613313-d7340b80-45b9-11ea-9b16-ba488172e428.png)
+![3](https://user-images.githubusercontent.com/46879948/73613314-d7340b80-45b9-11ea-8d83-77e32ef0113e.png)
+![4](https://user-images.githubusercontent.com/46879948/73613315-d7340b80-45b9-11ea-9c10-21152de0a639.png)
