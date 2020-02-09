@@ -1,3 +1,5 @@
+I only updated Lab 1 code in my github to complete Lab 2. Felt redundant to add another section of similar code.
+
 For lab #2, add the following functionality to Umpire Buddy:
 
 There are 2 events that you must check for: If the batter strikes out, or walks. The umpire buddy should perform as follows, based on which event occurs first:
